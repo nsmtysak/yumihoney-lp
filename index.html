@@ -37,7 +37,6 @@
   .hero h1{font-size:30px; line-height:1.6; margin:20px 0 14px; font-weight:800; color:var(--brown);}
   .hero h1 .em{color:var(--gold-deep);}
   .hero p.lead{font-size:16px; color:var(--brown-soft); max-width:560px; margin:0 auto 26px;}
-  .hero .sub-link{display:block; margin-top:14px; font-size:13px; color:var(--brown-soft); text-decoration:none; border-bottom:1px dashed var(--line); padding-bottom:2px;}
   .hero-photo{border-radius:24px 24px 0 0;}
 
   .cta{display:inline-block; text-decoration:none; font-weight:800; font-size:16px; padding:15px 34px; border-radius:999px; background:var(--gold); color:#fff; box-shadow:0 12px 24px -10px rgba(168,118,26,.7);}
@@ -49,20 +48,15 @@
   .sec-lead{text-align:center; color:var(--brown-soft); max-width:580px; margin:0 auto 34px; font-size:15px;}
 
   /* こだわり 3点 */
-  .kodawari{display:grid; grid-template-columns:repeat(3,1fr); gap:16px;}
-  .kbox{background:var(--paper); border:1px solid var(--line); border-radius:18px; padding:20px 18px;}
-  .kbox h3{font-size:16px; color:var(--brown); margin-bottom:8px; line-height:1.6;}
-  .kbox p{font-size:13px; color:var(--brown-soft); line-height:1.85;}
-  .kbox .note{display:block; margin-top:8px; font-size:11.5px; color:#a08650;}
+  .kodawari{display:grid; grid-template-columns:1fr; gap:16px; max-width:640px; margin:0 auto;}
+  .kbox{background:var(--paper); border:1px solid var(--line); border-radius:18px; padding:22px 24px;}
+  .kbox h3{font-size:17px; color:var(--brown); margin-bottom:10px; line-height:1.6;}
+  .kbox p{font-size:14px; color:var(--brown-soft); line-height:1.9;}
+  .kbox p + p{margin-top:8px;}
+  .kbox .note{font-size:12px; color:#a08650; line-height:1.8;}
 
-  /* 本物の見分けかた */
+  /* 非加熱の帯 */
   .choose{background:var(--paper); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
-  .clist{max-width:620px; margin:0 auto;}
-  .citem{background:var(--cream); border:1px solid var(--line); border-radius:18px; padding:20px 22px; margin-bottom:14px;}
-  .citem .cnum{display:inline-block; font-size:13px; font-weight:800; color:#fff; background:var(--gold); width:26px; height:26px; line-height:26px; text-align:center; border-radius:50%; margin-right:9px; vertical-align:2px;}
-  .citem h3{display:inline; font-size:17px; color:var(--brown);}
-  .citem p{font-size:14px; color:var(--brown-soft); margin-top:10px; line-height:1.9;}
-  .citem .src{display:block; margin-top:8px; font-size:11.5px; color:#a08650;}
   /* 熱を加えない理由 */
   .nosay{max-width:620px; margin:26px auto 0; background:var(--brown); color:#f2e7d6; border-radius:20px; padding:24px 26px;}
   .nosay .ns-ttl{font-size:16px; font-weight:800; color:#fff; margin-bottom:12px; line-height:1.65;}
@@ -216,10 +210,9 @@
 <div class="hero">
   <div class="wrap">
     <div class="award">&#11088; 五つ星ひょうご 選定商品 ／ 兵庫・稲美町</div>
-    <h1>今年しか採れない蜜を、<br><span class="em">巣箱ひとつずつ</span>、確かめて。</h1>
-    <p class="lead">兵庫県稲美町の、小さな養蜂場です。採れたての蜜を、常温のまま、ただ濾して瓶に詰めるだけ。糖度と香りと味を巣箱ごとに確かめて、その季節のいちばん良い状態でお届けしています。</p>
+    <h1>一期一会の美味しさを。<br><span class="em">巣箱ごとの個性</span>を、<br>楽しんでいただきたいです。</h1>
+    <p class="lead">兵庫県稲美町にある、小さな養蜂場です。採れたてのはちみつを、あえて熱を加えずに、そのままそっと瓶に詰めました。巣箱によって、糖度も香りも味もぜんぶ違います。「今の季節だけのいちばん美味しい状態」をひとつひとつ確かめながらお届けしています。</p>
     <a class="cta" href="#lineup">今お出しできる蜜を見る &rarr;</a>
-    <a class="sub-link" href="#choose">はちみつの選びかたから読む &darr;</a>
   </div>
   <div class="wrap" style="max-width:760px; padding:0;">
     <div class="hero-photo" style="margin:34px 22px 0; height:360px; overflow:hidden;"><img src="assets/top.jpg" alt="濾し器に流れ落ちる採れたての蜜" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
@@ -230,50 +223,34 @@
 <section>
   <div class="wrap">
     <div class="eyebrow">OUR HONEY</div>
-    <h2 class="sec">3つの、ゆずれないこと。</h2>
+    <h2 class="sec">3つの、こだわり。</h2>
     <div class="kodawari">
       <div class="kbox">
         <h3>香りのために、<br>常温のまま濾します。</h3>
-        <p>加熱は、たくさんの量をむらなく早く扱うための工程です。私たちは採れたてを常温のまま、ただ濾すだけ。時間をかけるぶん、いちばん繊細な香りが、そのまま瓶の中に残ります。</p>
+        <p>はちみつを口に入れたときの、ふわっと広がる香りを守りたいために、加熱処理はしておりません。</p>
+        <p>よくある加熱処理は、効率よくたくさん出荷するためのもの。でも、有美ちゃんの養蜂場では、採れたてそのままにこだわっています。常温のままゆっくり濾すのは時間がかかりますが、そうすることで、はちみつ本来の優しく繊細な香りをそのまま瓶に閉じ込めることができるんです。</p>
+        <p class="note">※寒くなるとはちみつは固まってしまう習性があります。食べやすいように、低温で温度管理をし出荷することもあります。</p>
       </div>
       <div class="kbox">
         <h3>巣箱ひとつずつ、<br>確かめてから。</h3>
-        <p>蜜は、巣箱ごとに違います。同じ場所でも、蜂が通った花が違えば味が変わる。だから出荷の前に、糖度・香り・味をひと箱ずつ確かめます。その違いを見きわめて、良い状態のものだけをお渡しするためです。</p>
+        <p>「美味しい！！」のために、巣箱ごとのチェックを欠かしません。</p>
+        <p>みつばちさんが集めてくれる花のみつが場所や時期によって違うので、巣箱ごとに全然味が違うんです。だからお届けする前に、すべての巣箱の糖度や香りを確かめます。納得のいく良い状態のものだけを、責任をもってお届けします。</p>
       </div>
       <div class="kbox">
-        <h3>今年の味は、<br>今年だけのものです。</h3>
-        <p>その年の花の咲きかたと、その年の天候が、そのまま味になります。だから蜜は、季節ごと、年ごとに表情を変えます。巣箱ごとの持ち味をそのままお届けするので、今年の蜜は、今年のうちに。</p>
+        <h3>今年の美味しさは、<br>今年だけの特別なもの。</h3>
+        <p>その年の花の咲き具合や、その時々の天候が、そのままはちみつの味わいになります。季節や場所によって表情を変えるので、巣箱ごとに採蜜し瓶に詰めております。「今年の蜜」との一期一会の出会いを、どうぞお楽しみください。</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 3. 本物の見分けかた -->
-<section class="choose" id="choose">
+<!-- 3. 非加熱 -->
+<section class="choose">
   <div class="wrap">
-    <div class="eyebrow">HOW TO CHOOSE</div>
-    <h2 class="sec">本物の見分けかたを、<br>先にお伝えします。</h2>
-    <p class="sec-lead">はちみつを選ぶ物差しは、ご自宅の瓶で、いますぐ確かめられます。ラベルを見ればわかることを2つ、先にお伝えします。私たちの瓶にも、どうぞ同じ物差しを当ててみてください。</p>
-    <div class="clist">
-
-      <div class="citem">
-        <span class="cnum">一</span><h3>裏の「原材料名」を見る</h3>
-        <p>純粋なはちみつなら、原材料名は「はちみつ」の一語だけです。砂糖や水あめを加えたものは「加糖はちみつ」、精製したものは「精製はちみつ」と、別の名前で表示する決まりになっています。</p>
-        <span class="src">出典：はちみつ類の表示に関する公正競争規約</span>
-      </div>
-
-      <div class="citem">
-        <span class="cnum">二</span><h3>「原産国」を見る</h3>
-        <p>日本で流通するはちみつのうち、国産はおよそ6%。残りの多くは輸入で、そのうち約7割が中国産です。「国産」と書かれた瓶は、それだけでもう少数派です。</p>
-        <span class="src">出典：農林水産省「養蜂をめぐる情勢」</span>
-      </div>
-
-    </div>
-
-    <div class="nosay">
+    <div class="nosay" style="margin-top:0;">
       <div class="ns-ttl">香りのために、<br>非加熱です。</div>
-      <p>私たちの蜜は、<strong>非加熱</strong>です。採れたてを常温のまま、ただ濾して瓶に詰めます。加熱をすれば作業は早く進みますが、いちばん先に軽くなるのが香りです。だから私たちは、時間のかかるほうを選んでいます。</p>
-      <p>瓶を開けたときに、その季節の花がふっと立ちのぼること。私たちが申し上げるのは、この一点だけです。香りのために、非加熱で。こだわりは、そこに尽きます。</p>
+      <p>有美ちゃんの養蜂場の蜜は、<strong>非加熱</strong>です。採れたてを常温のまま、ただ濾して瓶に詰めます。加熱をすれば作業は早く進みますが、いちばん先に軽くなるのが香りです。だから、時間のかかるほうを選んでいます。</p>
+      <p>瓶を開けたときに、その季節の花がふっと立ちのぼることを、楽しんでいただきたいです。</p>
     </div>
   </div>
 </section>
@@ -282,8 +259,8 @@
 <section>
   <div class="wrap">
     <div class="eyebrow">CERTIFIED</div>
-    <h2 class="sec">私たち以外の目でも、<br>確かめられています。</h2>
-    <p class="sec-lead">つくり手の言葉に加えて、地域の皆さまからいただいた評価も、そのまま載せます。兵庫県物産協会による選定と、稲美町からの採用です。</p>
+    <h2 class="sec">「五つ星ひょうご」「稲美町 ふるさと納税返礼品」に<br>選んでいただきました。</h2>
+    <div style="height:22px;"></div>
     <div class="cert-card">
       <div class="cert-top">
         <span class="cert-star">&#11088;</span>
@@ -294,7 +271,7 @@
       </div>
       <div class="cert-body">
         <div class="cert-photo"><img src="assets/cert-5stars.jpg" alt="五つ星ひょうご選定書（令和2年3月・兵庫県知事名）"></div>
-        <p class="cert-desc">兵庫県内の数ある特産品の中から選ばれる「五つ星ひょうご」。稲美町の純粋はちみつが、令和元年度・調味料部門の選定商品に選ばれています。</p>
+        <p class="cert-desc">兵庫県内の数ある特産品の中から選ばれる「五つ星ひょうご」。稲美町の純粋はちみつが、令和元年度・調味料部門の選定商品に選んでいただけました。</p>
         <div class="cert-tags">
           <span class="cert-tag">令和元年度 選定</span>
           <span class="cert-tag">調味料部門</span>
@@ -354,25 +331,25 @@
           <div class="cdot"></div>
           <div class="cseason">4月末</div>
           <div class="cname">れんげ蜜</div>
-          <div class="ctaste">少し酸味があって、まろやか。はちみつらしい甘さを覚えるなら、まずここから。</div>
+          <div class="ctaste">少し酸味があって、まろやか。よくお客様に「昔なつかしいはちみつの味」と言っていただけます。</div>
         </div>
         <div class="cseg">
           <div class="cdot"></div>
           <div class="cseason">5月中旬</div>
           <div class="cname">アカシア蜜</div>
-          <div class="ctaste">あっさりとして食べやすい味。毎日つづけて食べるのに向いています。</div>
+          <div class="ctaste">あっさりとして食べやすい味で、人気です。</div>
         </div>
         <div class="cseg">
           <div class="cdot"></div>
           <div class="cseason">5月末</div>
           <div class="cname">ヘアリーベッチ蜜</div>
-          <div class="ctaste">れんげのあとに咲く花から。その年の天候しだいで出会える、5月末の蜜です。</div>
+          <div class="ctaste">私が一番好きなはちみつの味です。フローラルな香りが口の中で広がり、すっきりした甘さです。</div>
         </div>
         <div class="cseg">
           <div class="cdot"></div>
           <div class="cseason">6月上旬</div>
           <div class="cname">百花蜜</div>
-          <div class="ctaste">いろいろな花から集めた蜜。その年の稲美町の景色が、そのまま味になります。</div>
+          <div class="ctaste">いろいろな花から集めた蜜。その年の稲美町の景色が、そのまま味になります。春の百花蜜はまろやかで、夏の百花蜜はコクがあり、色でも味でも楽しむことができます。</div>
         </div>
       </div>
     </div>
@@ -392,7 +369,6 @@
       <div class="ecard"><div class="ehead"><span class="ei">&#129348;</span><h4>まず、ひとさじ</h4></div><p>すくったスプーンを立てると、糸を引いてゆっくり落ちます。舌の上に置いて、溶けきるまで待ってみてください。甘さが引いたあとに、花の香りが鼻へ抜けていきます。</p></div>
       <div class="ecard"><div class="ehead"><span class="ei">&#129379;</span><h4>冷たいヨーグルトに</h4></div><p>冷えたヨーグルトの上では、蜜は線のまま、白い上にとどまります。白いところごと、そのまますくってみてください。ひと口目で酸味がすっと引いて、甘さだけが残ります。</p></div>
     </div>
-    <p style="text-align:center; margin-top:18px; font-size:13px; color:var(--brown-soft);">花の種類によって、合う食べかたも少しずつ違います。火を入れて使うなら香りの軽いアカシア蜜を、れんげ蜜と百花蜜は、仕上げの最後のひとさじで。</p>
   </div>
 </section>
 
@@ -426,7 +402,7 @@
     <div class="reason">
       <h3>こだわっていることを、ぜんぶ書いておきます。</h3>
       <div class="ritem"><b>一．国産であること</b><p>日本で流通するはちみつのうち、国産はおよそ6%。その6%のなかの、さらに小さなひと粒が、稲美町のこの養蜂場です。</p></div>
-      <div class="ritem"><b>二．採れたその日に、瓶へ詰めること</b><p>採れた蜜は、その日のうちに瓶へ移します。缶で寝かせる時間の代わりに、採れたてのまま瓶の中へ。見込みで詰めていくので、1kgや480gが先に売り切れることもあります。</p></div>
+      <div class="ritem"><b>二．採れたその日に、瓶へ詰めること</b><p>採れた蜜は、その日のうちに瓶へ移します。缶で寝かせる時間の代わりに、採れたてのまま瓶の中へ。見込みで詰めていくので、1kgや480gが先に売り切れることもあります。なぜすぐに瓶へ詰めるかというと、缶の中にはちみつを入れていると缶がさびて、さびた味のはちみつになってしまうからです。</p></div>
       <div class="ritem"><b>三．抗生剤不使用と、検査のこと</b><p>蜂を育てるところから、抗生剤不使用でやっています。採れた蜜は、残留農薬検査とグリホサート検査を受けています。</p></div>
       <div class="ritem"><b>四．自然まかせであること</b><p>その年の花の咲きかたと天候が、そのまま採れ高になります。採れた分だけを、その年のお渡し分としています。</p></div>
       <div class="ritem"><b>五．手間をかけること</b><p>常温のまま、時間をかけてゆっくり濾します。手間をかけるぶん、香りがそのまま瓶に残ります。</p></div>
@@ -490,12 +466,9 @@
 <!-- 10. 購入導線 -->
 <section id="buy">
   <div class="wrap">
-    <div class="eyebrow">NEXT JAR</div>
-    <h2 class="sec">次の蜜が採れたら、<br>まっさきにお知らせします。</h2>
-    <p class="sec-lead">瓶が空くころには、季節はもう次の花へ移っています。いまお出しできる蜜は、通販サイトでご覧いただけます。</p>
     <div class="buyrow">
       <a class="buybtn main" href="https://yumihoney.shop-pro.jp/" target="_blank" rel="noopener"><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7"><path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1.4" fill="#fff"/><circle cx="18" cy="20" r="1.4" fill="#fff"/></svg></span><span>通販サイトで今の蜜を見る<span class="sub">yumihoney.shop-pro.jp</span></span></a>
-      <a class="buybtn" href="https://www.instagram.com/yumicyanhoney/" target="_blank" rel="noopener"><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="#A8761A" stroke-width="1.7"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.4"/><circle cx="17" cy="7" r="1" fill="#A8761A"/></svg></span><span>Instagram で新しい蜜のお知らせを受け取る<span class="sub">@yumicyanhoney ／ 採れた蜜から、そのつどお知らせします</span></span></a>
+      <a class="buybtn" href="https://www.instagram.com/yumicyanhoney/" target="_blank" rel="noopener"><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="#A8761A" stroke-width="1.7"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.4"/><circle cx="17" cy="7" r="1" fill="#A8761A"/></svg></span><span>Instagram で新しい情報をお知らせします<span class="sub">@yumicyanhoney</span></span></a>
     </div>
     <p style="text-align:center; margin-top:20px; font-size:13px; color:var(--brown-soft);">食べた感想は <strong style="color:var(--gold-deep);">#有美ちゃんの養蜂場</strong> で。みなさんの一枚が、次の誰かの楽しみになります。</p>
   </div>
@@ -506,7 +479,7 @@
   <div class="wrap">
     <div class="eyebrow">IN STORES</div>
     <h2 class="sec">近くのお店でも、<br>手に取っていただけます。</h2>
-    <p class="sec-lead">稲美町とその周りの10か所で、私たちの瓶を置いていただいています。直売所やスーパーの棚に並んでいますので、実物を見て、重さを持って、その日にある蜜からお選びいただけます。並ぶ種類と数はお店ごとに変わりますので、お目当てがあるときは、お店にお尋ねください。店名をタップすると、地図が開きます。</p>
+    <p class="sec-lead">稲美町とその周りの10か所で、有美ちゃんの養蜂場のはちみつを置いていただいています。直売所やスーパーの棚に並んでいますので、実物を見て、重さを持って、その日にある蜜からお選びいただけます。</p>
     <div class="stores">
       <a class="store" href="https://www.google.com/maps/search/?api=1&amp;query=JA%E3%81%84%E3%81%AA%E3%81%BF%20%E5%85%B5%E5%BA%AB%E7%9C%8C%E7%A8%B2%E7%BE%8E%E7%94%BA" target="_blank" rel="noopener">JAいなみ</a>
       <a class="store" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%AB%E3%81%98%E3%81%84%E3%82%8D%E3%83%95%E3%82%A1%E3%83%BC%E3%83%9F%E3%83%B3%20%E5%85%B5%E5%BA%AB%E7%9C%8C" target="_blank" rel="noopener">にじいろファーミン</a>
